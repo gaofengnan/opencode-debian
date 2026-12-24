@@ -61,7 +61,7 @@ build_cli() {
         return 1
     fi
 
-    local FULL_VERSION="${opencode_VERSION}-${BUILD_VERSION}~griffo_${build_arch}"
+    local FULL_VERSION="${opencode_VERSION}-${BUILD_VERSION}~gaofn_${build_arch}"
     docker build . -f Dockerfile.cli -t "opencode-cli-$build_arch" \
       --build-arg opencode_VERSION="$opencode_VERSION" \
       --build-arg BUILD_VERSION="$BUILD_VERSION" \

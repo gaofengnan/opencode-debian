@@ -1,10 +1,10 @@
 Source: opencode
 Section: devel
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://opencode.ai
 Package: opencode-cli
-Version: opencode_VERSION-BUILD_VERSION~griffo
+Version: opencode_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: libc6 (>= 2.17)
 Recommends: ripgrep, git

@@ -2,6 +2,8 @@
 
 # OpenCode
 
+> Fork of [dariogriffo/opencode-debian](https://github.com/dariogriffo/opencode-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **The open source AI coding agent.**
 
 ![GitHub Release](https://img.shields.io/github/v/release/anomalyco/opencode?display_name=tag&color=%23a6a)
@@ -15,7 +17,7 @@ OpenCode is an open source AI coding agent. It reads, edits and runs code in
 your project and works with Anthropic, OpenAI, Google, local and many other
 model providers.
 
-These packages come from [deb.griffo.io](https://deb.griffo.io):
+These packages come from [deb.gaofn.xyz](https://deb.gaofn.xyz):
 
 | Package | Command | What it is |
 |---|---|---|

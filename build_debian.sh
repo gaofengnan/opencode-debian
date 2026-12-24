@@ -92,9 +92,9 @@ build_architecture() {
         return 1
     fi
 
-    # One package for every suite, versioned <ver>-<build>~griffo: above
+    # One package for every suite, versioned <ver>-<build>~gaofn: above
     # upstream's own <ver>, so apt takes over an upstream install.
-    FULL_VERSION="$opencode_VERSION-${BUILD_VERSION}~griffo_${build_arch}"
+    FULL_VERSION="$opencode_VERSION-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     if ! docker build . -t "opencode-$build_arch" \
